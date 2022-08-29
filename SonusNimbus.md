@@ -1,5 +1,12 @@
-# SonusNimbus
+# About
 Welcome to SonusNimbus, a SoundCloud clone in development. SonusNimbus's main features are songs and comments allowing users to create, view, update, and delete songs. Users are also able to add, view, and delete comments on songs.
+
+## Technologies Used
+
+* PostgresSQL
+* Express
+* React
+* NodeJS
 
 ## Features
 1. Songs
