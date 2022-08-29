@@ -5,6 +5,10 @@ Follow the link below to get started.
 
 https://sonus-nimbus.herokuapp.com/
 
+## API Routes and Database Schema
+For full documentation on API Routes with the database schema, follow the link below
+https://github.com/juanpunchman/SoundCloudClone/blob/main/backend/API-docs-SoundCloud.md
+
 ## Technologies Used
 
 * <img src="https://user-images.githubusercontent.com/60123981/187137781-0a1212e8-5ec4-4dd9-8020-f4de064b0ba0.svg" width="20"> PostgresSQL
