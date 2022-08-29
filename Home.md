@@ -6,10 +6,9 @@ Follow the link below to get started.
 https://sonus-nimbus.herokuapp.com/
 
 ## API Routes and Database Schema
-For full documentation on API Routes with the database schema, follow the link below [https://github.com/juanpunchman/SoundCloudClone/blob/main/backend/API-docs-SoundCloud.md](API Routes with Database Schema)
-[API Routes with Database Schema](https://github.com/juanpunchman/SoundCloudClone/blob/main/backend/API-docs-SoundCloud.md)
+For full documentation on API Routes with the database schema, click [API Routes with Database Schema](https://github.com/juanpunchman/SoundCloudClone/blob/main/backend/API-docs-SoundCloud.md).
 
-https://github.com/juanpunchman/SoundCloudClone/blob/main/backend/API-docs-SoundCloud.md
+To just view the database schema, click [Database Schema here or on the pages to the right.](https://github.com/juanpunchman/SoundCloudClone/wiki/Database-Schema)
 
 ## Technologies Used
 
