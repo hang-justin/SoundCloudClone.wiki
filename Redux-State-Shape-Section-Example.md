@@ -1,3 +1,6 @@
+## Redux State Shape
+Watch out for the hidden array!
+
 ```
 store = {
   session: {
