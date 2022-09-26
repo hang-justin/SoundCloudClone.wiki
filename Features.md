@@ -13,7 +13,7 @@
 * Users are able to interact with songs that they view by posting comments.
 * Only creators of the comments are able to delete their comments or if the associated song is deleted erasing all comments.
 
-* Audio Player
+## Audio Player
 * Upon clicking play, an audio player will pop up at the bottom of the page.
 * Click play again will toggle the play/pause of the audio player if the source is the same
 * Click play on another track will result the current song to stop playing and play the track last clicked on.
