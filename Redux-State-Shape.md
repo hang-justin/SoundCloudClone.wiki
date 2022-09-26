@@ -1,5 +1,4 @@
 ## Redux State Shape
-Watch out for the hidden array!
 
 ```
 store = {
@@ -22,9 +21,20 @@ store = {
       url,
       imageUrl,
       createdAt,
-      updatedAt
+      updatedAt,
+      comments: []
     },
-    current: {
+  },
+  artists: {
+    id: {
+      id,
+      username,
+      totalSongs,
+      totalAlbums
+    }
+  },
+  audioPlayer: {
+    currentTrack: {
       id,
       userId,
       albumId,
@@ -34,34 +44,13 @@ store = {
       imageUrl,
       createdAt,
       updatedAt,
-      Artist: {
-        id,
-        username
-      },
-      Album: {
-        id,
-        title,
-        imageUrl
-      },
-      comments: [
-        {
-          id,
-          userId,
-          body,
-          songId,
-          createdAt,
-          updatedAt
-        }
-      ]
-    }
+      comments: []
+    },
+    history: [],
+    isPlaying: boolean
   },
-  artists: {
-    id: {
-      id,
-      username,
-      totalSongs,
-      totalAlbums
-    }
+  profilePics: {
+    username: imgUrl
   }
 }
 
